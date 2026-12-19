@@ -69,3 +69,4 @@ docker compose up --build -d
 
 ## Disclaimer
 StockPulse AI provides financial data aggregation, quantitative indicators, and AI-assisted research synthesis for educational and informational purposes only. It does not prove single-factor causality or provide personalized investment advice.
+## Stock_Pulse
