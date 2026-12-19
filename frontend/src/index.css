@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-slate-50 text-slate-900 dark:bg-navy-950 dark:text-slate-100 font-sans;
+  }
+}
+
+.terminal-card {
+  @apply rounded-xl border border-slate-200/80 dark:border-slate-800/80 bg-white/95 dark:bg-navy-900/90 backdrop-blur-sm shadow-sm;
+}
+
+.terminal-card-hover {
+  @apply terminal-card transition-all duration-200 hover:border-electric-blue/50 hover:shadow-lg hover:shadow-electric-blue/5;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(100, 116, 139, 0.35);
+  border-radius: 9999px;
+}
